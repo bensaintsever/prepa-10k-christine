@@ -568,7 +568,7 @@ d'abord le samedi 6, l'affûtage a été avancé de deux jours).
 - Repères : test VMA demi-Cooper mer. 14 oct. et mar. 5 janv. (reporté après la chute à vélo du 7 déc.), simulation complète jeu. 14 janv.
 
 **Semaine type à partir du 4 janvier 2027** (décidée le 29 décembre) : bras lundi, qualité mardi,
-repos mercredi, Hyrox jeudi, jambes vendredi, EF samedi, longue dimanche. Plus de journée double.
+repos mercredi, Hyrox jeudi, EF le midi + jambes vendredi, EF samedi, longue dimanche.
 
 **Ajouts du 4 octobre 2026**
 - **Séance bras spécifique Hyrox le mardi** (jour sans course) : base 3 × 10-12 en octobre,
