@@ -565,7 +565,10 @@ d'abord le samedi 6, l'affûtage a été avancé de deux jours).
 - **Doubles Mixte = charges hommes** à toutes les stations, wall ball 6 kg à 3 m compris.
   Benjamin prend l'essentiel des sleds, du farmers et des fentes ; wall balls 6 kg ajoutés
   à la séance jambes à partir de décembre (la salle de Christine en a une).
-- Repères : test VMA demi-Cooper mer. 14 oct. et mer. 6 janv. (reporté après la chute à vélo du 7 déc.), simulation complète jeu. 14 janv.
+- Repères : test VMA demi-Cooper mer. 14 oct. et mar. 5 janv. (reporté après la chute à vélo du 7 déc.), simulation complète jeu. 14 janv.
+
+**Semaine type à partir du 4 janvier 2027** (décidée le 29 décembre) : bras lundi, qualité mardi,
+repos mercredi, Hyrox jeudi, jambes vendredi, EF samedi, longue dimanche. Plus de journée double.
 
 **Ajouts du 4 octobre 2026**
 - **Séance bras spécifique Hyrox le mardi** (jour sans course) : base 3 × 10-12 en octobre,

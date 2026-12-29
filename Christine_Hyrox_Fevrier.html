@@ -450,13 +450,13 @@ html{scroll-padding-top:calc(var(--shell-h) + env(safe-area-inset-top) + 12px)}
       </div>
       <div class="tile">
         <span class="k">Pic de volume</span>
-        <span class="v">27,5<span class="unit"> km</span></span>
+        <span class="v">27<span class="unit"> km</span></span>
         <span class="n">Jamais plus de +20 % d'une semaine à l'autre</span>
       </div>
       <div class="tile">
         <span class="k">Qualité / semaine</span>
         <span class="v">1<span class="unit"> séance</span></span>
-        <span class="n">Le mercredi, toujours seule dans sa journée</span>
+        <span class="n">Le mardi à partir de janvier, seule dans sa journée</span>
       </div>
     </div>
   </header>
@@ -468,7 +468,7 @@ html{scroll-padding-top:calc(var(--shell-h) + env(safe-area-inset-top) + 12px)}
       <p>
         Le volume monte jusqu'au Maroc, s'interrompt dix jours (retour du Maroc le mercredi 11 novembre, reprise dès le jeudi), repart d'environ 65 % puis remonte
         par paliers de moins de 20 %. La chute à vélo du 7 décembre coupe le bloc VMA&nbsp;: dix jours d'arrêt,
-        puis une reprise en endurance pendant les fêtes (16 puis 21 km) avant de retrouver 24 à 27 km en janvier.
+        puis une reprise en endurance pendant les fêtes (16 puis 21 km) avant de retrouver 18 à 24 km en janvier.
       </p>
     </div>
 
@@ -483,7 +483,7 @@ html{scroll-padding-top:calc(var(--shell-h) + env(safe-area-inset-top) + 12px)}
       </div>
       <div class="chart-scroll">
         <svg id="chart" viewBox="0 0 780 310" role="img"
-             aria-label="Volume hebdomadaire de S1 à S18 : 13, 23, 24, 27, Maroc 0 à 8, puis 14 (reprise dès le mardi), 20, 20,5, 24, chute à vélo 0, 5, 16, 21, 24,5, 22,5, 27, 21,5 et 8 km."></svg>
+             aria-label="Volume hebdomadaire de S1 à S18 : 13, 23, 24, 27, Maroc 0 à 8, puis 14 (reprise dès le mardi), 20, 20,5, 24, chute à vélo 0, 5, 16, 21, 21, 18, 24, 17,5 et 8 km."></svg>
       </div>
       <div class="tip" id="tip"></div>
       <p class="chart-note">
@@ -545,7 +545,7 @@ html{scroll-padding-top:calc(var(--shell-h) + env(safe-area-inset-top) + 12px)}
         <h3>La qualité seule dans sa journée</h3>
         <p class="why">
           Un jour où il y a muscu et course, la course est un EF court. La séance de qualité tombe
-          donc le mercredi, sur des jambes reposées depuis 48 heures, et rien d'autre ce jour-là.
+          donc le mercredi, puis le mardi à partir de janvier, et rien d'autre ce jour-là.
         </p>
         <span class="delta">Muscu + course = EF court</span>
       </article>
@@ -593,11 +593,10 @@ html{scroll-padding-top:calc(var(--shell-h) + env(safe-area-inset-top) + 12px)}
   <section>
     <div class="sec-head">
       <span class="eyebrow">Semaine type</span>
-      <h2>Mercredi qualité, jeudi Hyrox</h2>
+      <h2>Mardi qualité, jeudi Hyrox</h2>
       <p>
-        Les deux sollicitations lourdes des jambes, muscu le lundi et Hyrox le jeudi, sont espacées de
-        72 heures. La qualité tombe entre les deux, sur des jambes fraîches. Le mardi, sans course,
-        est réservé à la séance bras spécifique Hyrox.
+        Semaine type à partir du 4 janvier. Le mercredi de repos sépare la qualité de l'Hyrox, et aucun jour
+        ne compte deux séances. Les jambes passent au vendredi.
       </p>
     </div>
 
@@ -605,21 +604,20 @@ html{scroll-padding-top:calc(var(--shell-h) + env(safe-area-inset-top) + 12px)}
       <div class="tpl">
         <div class="day">
           <span class="dn">Lun</span>
-          <span class="dt">EF court<br>+ jambes lourdes</span>
-          <span class="dd">25 à 35′ très facile. Muscu séparée, 3 à 6 répétitions.</span>
-          <span class="chips"><i class="chip run">EF</i><i class="chip gym">Jambes</i></span>
-        </div>
-        <div class="day">
-          <span class="dn">Mar</span>
           <span class="dt">Bras spécifique Hyrox</span>
           <span class="dd">Tirage, poussée, prise, gainage. 30 à 45′, aucune course.</span>
           <span class="chips"><i class="chip gym">Bras Hyrox</i></span>
         </div>
         <div class="day anchor">
-          <span class="dn">Mer · qualité</span>
+          <span class="dn">Mar · qualité</span>
           <span class="dt">Séance clé</span>
-          <span class="dd">VMA, seuil ou allure Hyrox selon la phase. Seule dans sa journée.</span>
+          <span class="dd">VMA, seuil ou allure Hyrox. Seule dans sa journée.</span>
           <span class="chips"><i class="chip run">Qualité</i></span>
+        </div>
+        <div class="day off">
+          <span class="dn">Mer</span>
+          <span class="dt">Repos complet</span>
+          <span class="dd">Il sépare la qualité de l'Hyrox.</span>
         </div>
         <div class="day">
           <span class="dn">Jeu</span>
@@ -627,21 +625,22 @@ html{scroll-padding-top:calc(var(--shell-h) + env(safe-area-inset-top) + 12px)}
           <span class="dd">Stations, puis relais à deux. En janvier, la simulation.</span>
           <span class="chips"><i class="chip hyrox">Hyrox</i></span>
         </div>
-        <div class="day off">
+        <div class="day">
           <span class="dn">Ven</span>
-          <span class="dt">Repos complet</span>
-          <span class="dd">Le seul jour vraiment off. Il absorbe mercredi et jeudi.</span>
+          <span class="dt">Jambes</span>
+          <span class="dd">Muscu seule, lourde et courte.</span>
+          <span class="chips"><i class="chip gym">Jambes</i></span>
         </div>
         <div class="day">
           <span class="dn">Sam</span>
-          <span class="dt">EF + lignes droites<br>+ spécifique running</span>
-          <span class="dd">Gammes, abducteurs, Rathleff. Faible impact.</span>
+          <span class="dt">EF 45′ + lignes droites<br>+ spécifique running</span>
+          <span class="dd">Très facile&nbsp;: les jambes sortent de la muscu.</span>
           <span class="chips"><i class="chip run">EF</i><i class="chip gym">Spécifique</i></span>
         </div>
         <div class="day anchor">
           <span class="dn">Dim</span>
           <span class="dt">Sortie longue</span>
-          <span class="dd">50 à 75′. En fin de bloc, un final au seuil ou à l'allure Hyrox.</span>
+          <span class="dd">50 à 75′. En fin de bloc, un final à l'allure Hyrox.</span>
           <span class="chips"><i class="chip run">Longue</i></span>
         </div>
       </div>
@@ -649,16 +648,15 @@ html{scroll-padding-top:calc(var(--shell-h) + env(safe-area-inset-top) + 12px)}
 
     <div class="tpl-note">
       <div>
-        <h3>Pourquoi mercredi et jeudi se suivent</h3>
-        Deux jours durs d'affilée, puis <b>vendredi off et samedi facile</b>. C'est ce qui laisse le reste
-        de la semaine vraiment facile. Les semaines de simulation, le mercredi passe en EF&nbsp;: qualité
-        puis simulation le lendemain, ce serait trop.
+        <h3>Si le vendredi laisse des courbatures</h3>
+        Baisser les charges d'environ 20&nbsp;% la semaine suivante. La sortie longue du dimanche passe avant la
+        muscu. La semaine de simulation, pas de jambes.
       </div>
       <div>
         <h3>Ce qu'on met dans la muscu</h3>
-        <b>Lundi jambes&nbsp;:</b> squat, hip thrust, fente arrière, mollets. Lourd et court.
-        À partir de décembre, <b>wall balls à 6 kg sur cible à 3 m</b>, la norme du Doubles Mixte.
-        <b>Mardi bras Hyrox&nbsp;:</b> tirage, poussée, prise et gainage, détaillés juste en dessous.
+        <b>Vendredi jambes&nbsp;:</b> squat, hip thrust, fente arrière, mollets. Lourd et court,
+        avec <b>wall balls à 6 kg sur cible à 3 m</b>, la norme du Doubles Mixte.
+        <b>Lundi bras Hyrox&nbsp;:</b> tirage, poussée, prise et gainage, détaillés juste en dessous.
       </div>
     </div>
 
@@ -670,12 +668,12 @@ html{scroll-padding-top:calc(var(--shell-h) + env(safe-area-inset-top) + 12px)}
 
   <section>
     <div class="sec-head">
-      <span class="eyebrow">Mardi · bras spécifique Hyrox</span>
+      <span class="eyebrow">Lundi · bras spécifique Hyrox</span>
       <h2>Chaque exercice sert une station</h2>
       <p>
         Le haut du corps travaille sur six des huit stations&nbsp;: SkiErg, sled push et pull, rameur, farmers,
-        wall balls. La séance tombe le mardi&nbsp;: pas de course ce jour-là, donc la règle des journées doubles
-        est respectée, et rien de lourd pour les jambes la veille de la qualité. Trois phases&nbsp;: base en octobre,
+        wall balls. La séance tombe le lundi à partir de janvier&nbsp;: pas de course ce jour-là, et rien de lourd
+        pour les jambes la veille de la qualité. Trois phases&nbsp;: base en octobre,
         force en novembre-décembre, circuit spécifique en janvier.
       </p>
     </div>
@@ -702,8 +700,8 @@ html{scroll-padding-top:calc(var(--shell-h) + env(safe-area-inset-top) + 12px)}
       </div>
       <div>
         <h3>Ce qui ne change pas</h3>
-        Pas de rameur le mardi (il charge les jambes) et pas de travail jambes lourd.
-        Dernière séance le mardi 26 janvier, puis seulement de la mobilité d'épaules.
+        Pas de rameur ce jour-là (il charge les jambes) et pas de travail jambes lourd.
+        Dernière séance le vendredi 29 janvier, puis seulement de la mobilité d'épaules.
         Au Maroc, les pompes et le gainage du circuit en chambre suffisent.
       </div>
     </div>
@@ -866,64 +864,60 @@ html{scroll-padding-top:calc(var(--shell-h) + env(safe-area-inset-top) + 12px)}
 <article class="week">
 <div class="wk-head"><span class="wk-code">S13</span><span class="wk-dates">28 déc. – 3 janv.</span><span class="wk-theme">Fêtes · retour de l'intensité</span><span class="spacer"></span><span class="phase-tag pt-fetes">Fêtes</span><span class="wk-vol"><span class="is">21 km</span></span></div>
 <div class="cols single"><div class="col col-new">
-<div class="s key"><span class="d">Lun 28</span><span class="t"><b>EF 30′</b> <span class="km">≈ 4 km</span></span></div>
 <div class="s gym"><span class="d">Lun 28</span><span class="t"><b>Jambes sans salle</b> — séance complète sauf le squat jump (page Renfo)<span class="pill gym">muscu</span></span></div>
+<div class="s key"><span class="d">Mar 29</span><span class="t"><b>EF 30′</b> <span class="km">≈ 4 km</span></span></div>
 <div class="s gym"><span class="d">Mar 29</span><span class="t"><b>Bras sans salle · genoux sans appui</b> — rowing élastique debout, développé élastique ou pompes mains sur une table (page Renfo)<span class="pill gym">bras Hyrox</span></span></div>
-<div class="s key"><span class="d">Mer 30</span><span class="t"><b>2 × 6 × 30/30 à 4′50</b> <span class="km">≈ 6 km</span> — r = 30″ trot, 3′ entre séries · 45′</span></div>
-<div class="s keep"><span class="d">Jeu 31</span><span class="t">Circuit Hyrox maison <b>sans burpees ni fentes</b> — wall balls + rowing élastique (page Renfo)<span class="pill hyrox">Hyrox</span></span></div>
+<div class="s keep"><span class="d">Mer 30</span><span class="t">Circuit Hyrox maison <b>sans burpees ni fentes</b> — wall balls + rowing élastique (page Renfo)<span class="pill hyrox">Hyrox</span></span></div>
+<div class="s key"><span class="d">Jeu 31</span><span class="t"><b>2 × 6 × 30/30 à 4′50</b> <span class="km">≈ 6 km</span> — r = 30″ trot, 3′ entre séries · 45′</span></div>
 <div class="s rest"><span class="d">Ven 1er</span><span class="t">Repos complet — jour de l'an</span></div>
 <div class="s key"><span class="d">Sam 2</span><span class="t"><b>EF 35′ + lignes droites</b> <span class="km">≈ 4,5 km</span></span></div>
 <div class="s key"><span class="d">Dim 3</span><span class="t"><b>Longue 55′</b> <span class="km">≈ 7 km</span></span></div>
 </div></div>
-<p class="wk-note"><b>Le test VMA est reporté au 6 janvier.</b> Fait le 30 décembre après trois semaines tronquées, il sous-estimerait sa forme et fausserait les allures de janvier.</p></article>
+<p class="wk-note"><b>Le test VMA est reporté au mardi 5 janvier.</b> Fait fin décembre après trois semaines tronquées, il sous-estimerait sa forme et fausserait les allures de janvier.</p></article>
 <article class="week">
-<div class="wk-head"><span class="wk-code">S14</span><span class="wk-dates">4 – 10 janv.</span><span class="wk-theme">Spécifique 1 · enchaînements</span><span class="spacer"></span><span class="phase-tag pt-spe">Spécifique</span><span class="wk-vol"><span class="is">24,5 km</span></span></div>
+<div class="wk-head"><span class="wk-code">S14</span><span class="wk-dates">4 – 10 janv.</span><span class="wk-theme">Spécifique 1 · enchaînements</span><span class="spacer"></span><span class="phase-tag pt-spe">Spécifique</span><span class="wk-vol"><span class="is">21 km</span></span></div>
 <div class="cols single"><div class="col col-new">
-<div class="s key"><span class="d">Lun 4</span><span class="t"><b>EF 35′</b> <span class="km">≈ 4,5 km</span></span></div>
-<div class="s gym"><span class="d">Lun 4</span><span class="t"><b>Jambes</b> — séparée de la course + wall balls 4 × 8<span class="pill gym">muscu</span></span></div>
-<div class="s gym"><span class="d">Mar 5</span><span class="t"><b>Bras Hyrox · circuit</b> — 4 tours : 250 m SkiErg + 10 rowing + 10 pompes + 40 m farmer<span class="pill gym">bras Hyrox</span></span></div>
-<div class="s key"><span class="d">Mer 6</span><span class="t"><b>TEST VMA n°2 demi-Cooper</b> — même protocole que le 14 octobre, reporté du 30 décembre <span class="km">≈ 6 km</span><span class="pill add">test</span></span></div>
+<div class="s gym"><span class="d">Lun 4</span><span class="t"><b>Bras Hyrox · circuit</b> — 4 tours : 250 m SkiErg + 10 rowing + 10 pompes + 40 m farmer<span class="pill gym">bras Hyrox</span></span></div>
+<div class="s key"><span class="d">Mar 5</span><span class="t"><b>TEST VMA n°2 demi-Cooper</b> — même protocole que le 14 octobre, reporté du 30 décembre <span class="km">≈ 6 km</span><span class="pill add">test</span></span></div>
+<div class="s rest"><span class="d">Mer 6</span><span class="t">Repos complet</span></div>
 <div class="s keep"><span class="d">Jeu 7</span><span class="t">Hyrox à deux — relais et zone de tag<span class="pill hyrox">Hyrox</span></span></div>
-<div class="s rest"><span class="d">Ven 8</span><span class="t">Repos complet</span></div>
-<div class="s key"><span class="d">Sam 9</span><span class="t"><b>EF 40′ + lignes droites + spécifique running</b> <span class="km">≈ 5 km</span><span class="pill gym">spécifique</span></span></div>
+<div class="s gym"><span class="d">Ven 8</span><span class="t"><b>Jambes</b> — séparée de la course + wall balls 4 × 8<span class="pill gym">muscu</span></span></div>
+<div class="s key"><span class="d">Sam 9</span><span class="t"><b>EF 45′ + lignes droites + spécifique running</b> <span class="km">≈ 6 km</span><span class="pill gym">spécifique</span></span></div>
 <div class="s key"><span class="d">Dim 10</span><span class="t"><b>Longue 70′</b> <span class="km">≈ 9 km</span></span></div>
 </div></div>
-<p class="wk-note"><b>Le test VMA reprend la place du mercredi</b> et recale les allures de janvier. Les enchaînements course + station commencent au Hyrox à deux du jeudi.</p></article>
+<p class="wk-note"><b>Nouvelle semaine type à partir d’ici&nbsp;:</b> bras le lundi, qualité le mardi, repos le mercredi, jambes le vendredi. Plus de double séance, et l’Hyrox du jeudi se fait après une journée de repos.</p></article>
 <article class="week peak">
-<div class="wk-head"><span class="wk-code">S15</span><span class="wk-dates">11 – 17 janv.</span><span class="wk-theme">Simulation complète</span><span class="spacer"></span><span class="phase-tag pt-spe">Spécifique</span><span class="wk-vol"><span class="is">22,5 km</span></span></div>
+<div class="wk-head"><span class="wk-code">S15</span><span class="wk-dates">11 – 17 janv.</span><span class="wk-theme">Simulation complète</span><span class="spacer"></span><span class="phase-tag pt-spe">Spécifique</span><span class="wk-vol"><span class="is">18 km</span></span></div>
 <div class="cols single"><div class="col col-new">
-<div class="s key"><span class="d">Lun 11</span><span class="t"><b>EF 35′</b> <span class="km">≈ 4,5 km</span></span></div>
-<div class="s gym"><span class="d">Lun 11</span><span class="t"><b>Jambes</b> — séparée de la course, sans wall balls<span class="pill gym">muscu</span></span></div>
-<div class="s gym"><span class="d">Mar 12</span><span class="t"><b>Bras Hyrox · circuit allégé</b> — 3 tours, simulation jeudi<span class="pill gym">bras Hyrox</span></span></div>
-<div class="s key"><span class="d">Mer 13</span><span class="t"><b>EF 35′</b> — semaine de simulation <span class="km">≈ 4,5 km</span></span></div>
+<div class="s gym"><span class="d">Lun 11</span><span class="t"><b>Bras Hyrox · circuit allégé</b> — 3 tours, simulation jeudi<span class="pill gym">bras Hyrox</span></span></div>
+<div class="s key"><span class="d">Mar 12</span><span class="t"><b>EF 35′</b> — semaine de simulation <span class="km">≈ 4,5 km</span></span></div>
+<div class="s rest"><span class="d">Mer 13</span><span class="t">Repos complet</span></div>
 <div class="s key"><span class="d">Jeu 14</span><span class="t"><b>SIMULATION COMPLÈTE Doubles Mixte</b> — 8 × 1 km + 8 stations aux charges officielles, à deux <span class="km">+ 8 km</span><span class="pill hyrox">simulation</span></span></div>
 <div class="s rest"><span class="d">Ven 15</span><span class="t">Repos complet</span></div>
 <div class="s key"><span class="d">Sam 16</span><span class="t"><b>EF 35′ souple</b> <span class="km">≈ 4,5 km</span></span></div>
 <div class="s key"><span class="d">Dim 17</span><span class="t"><b>Longue 70′</b> <span class="km">≈ 9 km</span></span></div>
 </div></div>
-<p class="wk-note"><b>Le mercredi passe en EF</b>&nbsp;: qualité puis simulation le lendemain, ce serait trop. La simulation fixe la répartition des stations et le temps cible du 4 février.</p></article>
+<p class="wk-note"><b>Pas de muscu jambes cette semaine</b>&nbsp;: le vendredi suit la simulation. Elle fixe la répartition des stations et le temps cible du 4 février.</p></article>
 <article class="week peak">
-<div class="wk-head"><span class="wk-code">S16</span><span class="wk-dates">18 – 24 janv.</span><span class="wk-theme">Spécifique 2 · allure Hyrox</span><span class="spacer"></span><span class="phase-tag pt-spe">Spécifique</span><span class="wk-vol"><span class="is">27 km</span></span></div>
+<div class="wk-head"><span class="wk-code">S16</span><span class="wk-dates">18 – 24 janv.</span><span class="wk-theme">Spécifique 2 · allure Hyrox</span><span class="spacer"></span><span class="phase-tag pt-spe">Spécifique</span><span class="wk-vol"><span class="is">24 km</span></span></div>
 <div class="cols single"><div class="col col-new">
-<div class="s key"><span class="d">Lun 18</span><span class="t"><b>EF 35′</b> <span class="km">≈ 4,5 km</span></span></div>
-<div class="s gym"><span class="d">Lun 18</span><span class="t"><b>Jambes</b> — séparée de la course + wall balls 4 × 8<span class="pill gym">muscu</span></span></div>
-<div class="s gym"><span class="d">Mar 19</span><span class="t"><b>Bras Hyrox · circuit</b> — 4 tours, prise et SkiErg à l'allure de course<span class="pill gym">bras Hyrox</span></span></div>
-<div class="s key"><span class="d">Mer 20</span><span class="t"><b>5 × 1 km à 6′05</b> (r = 1′30 trot) · 55′ <span class="km">≈ 8 km</span></span></div>
+<div class="s gym"><span class="d">Lun 18</span><span class="t"><b>Bras Hyrox · circuit</b> — 4 tours, prise et SkiErg à l'allure de course<span class="pill gym">bras Hyrox</span></span></div>
+<div class="s key"><span class="d">Mar 19</span><span class="t"><b>5 × 1 km à 6′05</b> (r = 1′30 trot) · 55′ <span class="km">≈ 8 km</span></span></div>
+<div class="s rest"><span class="d">Mer 20</span><span class="t">Repos complet</span></div>
 <div class="s keep"><span class="d">Jeu 21</span><span class="t">Hyrox — répartition validée en simulation<span class="pill hyrox">Hyrox</span></span></div>
-<div class="s rest"><span class="d">Ven 22</span><span class="t">Repos complet</span></div>
-<div class="s key"><span class="d">Sam 23</span><span class="t"><b>EF 40′ + lignes droites + spécifique running</b> <span class="km">≈ 5 km</span><span class="pill gym">spécifique</span></span></div>
+<div class="s gym"><span class="d">Ven 22</span><span class="t"><b>Jambes</b> — séparée de la course + wall balls 4 × 8<span class="pill gym">muscu</span></span></div>
+<div class="s key"><span class="d">Sam 23</span><span class="t"><b>EF 45′ + lignes droites + spécifique running</b> <span class="km">≈ 6,5 km</span><span class="pill gym">spécifique</span></span></div>
 <div class="s key"><span class="d">Dim 24</span><span class="t"><b>Longue 70′ dont les 15 dernières à 6′05</b> <span class="km">≈ 9,5 km</span></span></div>
 </div></div>
 <p class="wk-note"><b>Dernière semaine pleine.</b> L'allure Hyrox arrive dans la longue&nbsp;: tenir l'allure de course sur des jambes fatiguées, c'est la répétition générale.</p></article>
 <article class="week">
-<div class="wk-head"><span class="wk-code">S17</span><span class="wk-dates">25 – 31 janv.</span><span class="wk-theme">Affûtage</span><span class="spacer"></span><span class="phase-tag pt-taper">Affûtage</span><span class="wk-vol"><span class="is">21,5 km</span></span></div>
+<div class="wk-head"><span class="wk-code">S17</span><span class="wk-dates">25 – 31 janv.</span><span class="wk-theme">Affûtage</span><span class="spacer"></span><span class="phase-tag pt-taper">Affûtage</span><span class="wk-vol"><span class="is">17,5 km</span></span></div>
 <div class="cols single"><div class="col col-new">
-<div class="s key"><span class="d">Lun 25</span><span class="t"><b>EF 30′</b> <span class="km">≈ 4 km</span></span></div>
 <div class="s gym"><span class="d">Lun 25</span><span class="t"><b>Jambes — dernière séance lourde</b>, à J−10<span class="pill gym">muscu</span></span></div>
-<div class="s gym"><span class="d">Mar 26</span><span class="t"><b>Bras Hyrox · dernière séance</b> — 3 tours, volume −40 %<span class="pill gym">bras Hyrox</span></span></div>
-<div class="s key"><span class="d">Mer 27</span><span class="t"><b>4 × 1 km à 6′05</b> (r = 2′ trot) · 50′ <span class="km">≈ 7 km</span></span></div>
+<div class="s key"><span class="d">Mar 26</span><span class="t"><b>4 × 1 km à 6′05</b> (r = 2′ trot) · 50′ <span class="km">≈ 7 km</span></span></div>
+<div class="s rest"><span class="d">Mer 27</span><span class="t">Repos complet</span></div>
 <div class="s keep"><span class="d">Jeu 28</span><span class="t">Hyrox léger — transitions à deux, à J−7<span class="pill hyrox">Hyrox</span></span></div>
-<div class="s rest"><span class="d">Ven 29</span><span class="t">Repos complet</span></div>
+<div class="s gym"><span class="d">Ven 29</span><span class="t"><b>Bras Hyrox · dernière séance</b> — 3 tours, volume −40 %<span class="pill gym">bras Hyrox</span></span></div>
 <div class="s key"><span class="d">Sam 30</span><span class="t"><b>EF 35′ + lignes droites</b> + activation jambes légère, zéro courbature <span class="km">≈ 4,5 km</span></span></div>
 <div class="s key"><span class="d">Dim 31</span><span class="t"><b>Longue 45′</b> souple, à J−4 <span class="km">≈ 6 km</span></span></div>
 </div></div>
@@ -982,7 +976,7 @@ html{scroll-padding-top:calc(var(--shell-h) + env(safe-area-inset-top) + 12px)}
       <table>
         <thead><tr><th>Zone</th><th>Allure</th><th>FC</th><th>Usage</th></tr></thead>
         <tbody>
-          <tr><td>Endurance fondamentale</td><td class="num">7′20 – 8′00</td><td class="num">128 – 140</td><td><span class="ev">Lundi, samedi, sortie longue. Marcher les côtes si besoin.</span></td></tr>
+          <tr><td>Endurance fondamentale</td><td class="num">7′20 – 8′00</td><td class="num">128 – 140</td><td><span class="ev">Samedi, sortie longue. Marcher les côtes si besoin.</span></td></tr>
           <tr><td>Seuil</td><td class="num">5′55 – 6′05</td><td class="num">158 – 165</td><td><span class="ev">Phase de base et final des longues de décembre.</span></td></tr>
           <tr><td>Allure Hyrox</td><td class="num">6′05 – 6′10</td><td class="num">≈ 160 – 168</td><td><span class="ev">Janvier. Cible définitive fixée après la simulation.</span></td></tr>
           <tr><td>400 m (95-100 % VMA)</td><td class="num">≈ 2′03 au 400</td><td class="num">—</td><td><span class="ev">S11. Récupération 1′30 trot.</span></td></tr>
@@ -999,7 +993,7 @@ html{scroll-padding-top:calc(var(--shell-h) + env(safe-area-inset-top) + 12px)}
       <h2>La règle de décision</h2>
       <p>
         Test demi-Cooper&nbsp;: 6 minutes le plus loin possible. VMA en km/h = distance en mètres ÷ 100.
-        Le résultat recale toutes les allures du bloc VMA et l'allure Hyrox visée. Même test le 6 janvier (reporté du 30 décembre après la chute à vélo).
+        Le résultat recale toutes les allures du bloc VMA et l'allure Hyrox visée. Même test le 5 janvier (reporté du 30 décembre après la chute à vélo).
       </p>
     </div>
     <div class="tbl-scroll">
@@ -1067,7 +1061,7 @@ html{scroll-padding-top:calc(var(--shell-h) + env(safe-area-inset-top) + 12px)}
 
 <script>
 (function () {
-  var VOLS = [13, 23, 24, 27, null, 14, 20, 20.5, 24, 0, 5, 16, 21, 24.5, 22.5, 27, 21.5, 8];
+  var VOLS = [13, 23, 24, 27, null, 14, 20, 20.5, 24, 0, 5, 16, 21, 21, 18, 24, 17.5, 8];
   var NS = 'http://www.w3.org/2000/svg';
   var svg = document.getElementById('chart');
   var tip = document.getElementById('tip');
